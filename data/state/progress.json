@@ -790,5 +790,11 @@
   "fetched_at": "2026-11-20T11:33:52+09:00",
   "refreshed_for": "202610",
   "rows": 1100
+ },
+ "202611": {
+  "complete": true,
+  "countries": 243,
+  "fetched_at": "2026-12-16T05:17:32+09:00",
+  "rows": 1086
  }
 }
