@@ -1,4 +1,274 @@
 {
+ "AD": {
+  "first_seen": "202611",
+  "name": "안도라",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AE": {
+  "first_seen": "202611",
+  "name": "아랍에미리트",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AF": {
+  "first_seen": "202611",
+  "name": "아프가니스탄",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AG": {
+  "first_seen": "202611",
+  "name": "앤티가바부다",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AI": {
+  "first_seen": "202611",
+  "name": "앵귈라",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AL": {
+  "first_seen": "202611",
+  "name": "알바니아",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AM": {
+  "first_seen": "202611",
+  "name": "아르메니아",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AN": {
+  "first_seen": "202611",
+  "name": "네덜란드령 안틸레스",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AO": {
+  "first_seen": "202611",
+  "name": "앙골라",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AQ": {
+  "first_seen": "202611",
+  "name": "영국령 남극지역",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AR": {
+  "first_seen": "202611",
+  "name": "아르헨티나",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AT": {
+  "first_seen": "202611",
+  "name": "오스트리아",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AU": {
+  "first_seen": "202611",
+  "name": "호주",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AW": {
+  "first_seen": "202611",
+  "name": "아루바",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "AZ": {
+  "first_seen": "202611",
+  "name": "아제르바이잔",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BA": {
+  "first_seen": "202611",
+  "name": "보스니아헤르체고비나",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BB": {
+  "first_seen": "202611",
+  "name": "바베이도스",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BD": {
+  "first_seen": "202611",
+  "name": "방글라데시",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BE": {
+  "first_seen": "202611",
+  "name": "벨기에",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BF": {
+  "first_seen": "202611",
+  "name": "부르키나파소",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BG": {
+  "first_seen": "202611",
+  "name": "불가리아",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BH": {
+  "first_seen": "202611",
+  "name": "바레인",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BI": {
+  "first_seen": "202611",
+  "name": "부룬디",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BJ": {
+  "first_seen": "202611",
+  "name": "베냉",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BL": {
+  "first_seen": "202611",
+  "name": "생바르텔레미",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BM": {
+  "first_seen": "202611",
+  "name": "버뮤다",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BN": {
+  "first_seen": "202611",
+  "name": "브루나이",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BO": {
+  "first_seen": "202611",
+  "name": "볼리비아",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BQ": {
+  "first_seen": "202611",
+  "name": "보네르섬",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BR": {
+  "first_seen": "202611",
+  "name": "브라질",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BS": {
+  "first_seen": "202611",
+  "name": "바하마",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BT": {
+  "first_seen": "202611",
+  "name": "부탄",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BW": {
+  "first_seen": "202611",
+  "name": "보츠와나",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BY": {
+  "first_seen": "202611",
+  "name": "벨라루스",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "BZ": {
+  "first_seen": "202611",
+  "name": "벨리즈",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CA": {
+  "first_seen": "202611",
+  "name": "캐나다",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CC": {
+  "first_seen": "202611",
+  "name": "코코스제도",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CD": {
+  "first_seen": "202611",
+  "name": "콩고민주공화국",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CF": {
+  "first_seen": "202611",
+  "name": "중앙아프리카",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CG": {
+  "first_seen": "202611",
+  "name": "콩고",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CH": {
+  "first_seen": "202611",
+  "name": "스위스",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CI": {
+  "first_seen": "202611",
+  "name": "코트디부아르",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CK": {
+  "first_seen": "202611",
+  "name": "쿡제도",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CL": {
+  "first_seen": "202611",
+  "name": "칠레",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CM": {
+  "first_seen": "202611",
+  "name": "카메룬",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CN": {
+  "first_seen": "202611",
+  "name": "중국",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CO": {
+  "first_seen": "202611",
+  "name": "콜롬비아",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CR": {
+  "first_seen": "202611",
+  "name": "코스타리카",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CU": {
+  "first_seen": "202611",
+  "name": "쿠바",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CV": {
+  "first_seen": "202611",
+  "name": "카보베르데",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CW": {
+  "first_seen": "202611",
+  "name": "퀴라소",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CX": {
+  "first_seen": "202611",
+  "name": "크리스마스섬",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CY": {
+  "first_seen": "202611",
+  "name": "사이프러스",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
+ "CZ": {
+  "first_seen": "202611",
+  "name": "체코",
+  "reason": "재시도 실패: network: ConnectTimeout"
+ },
  "XK": {
   "first_seen": "202609",
   "name": "코소보",

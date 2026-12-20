@@ -207,3 +207,58 @@
 [2026-12-18 15:29:42] backfill 종료: 호출 0회, 완성 131/131개월 (최신 202611)
 [2026-12-19 15:07:41] backfill 종료: 호출 0회, 완성 131/131개월 (최신 202611)
 [2026-12-20 15:12:40] backfill 종료: 호출 0회, 완성 131/131개월 (최신 202611)
+[2026-12-20 16:08:37] 202611 AD(안도라) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:13:07] 202611 AE(아랍에미리트) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:17:38] 202611 AF(아프가니스탄) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:22:08] 202611 AG(앤티가바부다) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:26:38] 202611 AI(앵귈라) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:31:08] 202611 AL(알바니아) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:35:39] 202611 AM(아르메니아) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:40:09] 202611 AN(네덜란드령 안틸레스) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:44:39] 202611 AO(앙골라) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:49:09] 202611 AQ(영국령 남극지역) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:53:39] 202611 AR(아르헨티나) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 16:58:10] 202611 AT(오스트리아) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:02:40] 202611 AU(호주) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:07:10] 202611 AW(아루바) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:11:40] 202611 AZ(아제르바이잔) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:16:10] 202611 BA(보스니아헤르체고비나) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:20:41] 202611 BB(바베이도스) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:25:11] 202611 BD(방글라데시) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:29:41] 202611 BE(벨기에) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:34:11] 202611 BF(부르키나파소) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:38:41] 202611 BG(불가리아) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:43:12] 202611 BH(바레인) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:47:42] 202611 BI(부룬디) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:52:12] 202611 BJ(베냉) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 17:56:42] 202611 BL(생바르텔레미) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:01:13] 202611 BM(버뮤다) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:05:43] 202611 BN(브루나이) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:10:13] 202611 BO(볼리비아) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:14:44] 202611 BQ(보네르섬) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:19:14] 202611 BR(브라질) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:23:44] 202611 BS(바하마) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:28:15] 202611 BT(부탄) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:32:45] 202611 BW(보츠와나) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:37:15] 202611 BY(벨라루스) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:41:45] 202611 BZ(벨리즈) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:46:15] 202611 CA(캐나다) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:50:46] 202611 CC(코코스제도) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:55:16] 202611 CD(콩고민주공화국) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 18:59:46] 202611 CF(중앙아프리카) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:04:16] 202611 CG(콩고) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:08:47] 202611 CH(스위스) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:13:17] 202611 CI(코트디부아르) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:17:47] 202611 CK(쿡제도) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:22:17] 202611 CL(칠레) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:26:47] 202611 CM(카메룬) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:31:17] 202611 CN(중국) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:35:48] 202611 CO(콜롬비아) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:40:18] 202611 CR(코스타리카) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:44:49] 202611 CU(쿠바) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:49:19] 202611 CV(카보베르데) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:53:49] 202611 CW(퀴라소) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 19:58:20] 202611 CX(크리스마스섬) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 20:02:50] 202611 CY(사이프러스) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 20:07:20] 202611 CZ(체코) 건너뜀: 재시도 실패: network: ConnectTimeout
+[2026-12-20 20:07:20] monthly 종료: 호출 54회, 완성 130/131개월 (최신 202611)
